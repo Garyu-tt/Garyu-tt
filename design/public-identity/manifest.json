@@ -1,0 +1,105 @@
+{
+  "project": "mirbi",
+  "assets": [
+    {
+      "path": "docs/assets/brand/mirbi-banner-dark.svg",
+      "sha256": "eaabb86a5fe1ac2cecdfbebbc0f9d320a417d53d95b27e1092c017598f92356e"
+    },
+    {
+      "path": "docs/assets/brand/mirbi-logo-dark.svg",
+      "sha256": "5258df6747f7b4a7a2009c96633b096a7aab99ca1afc91fc829de88851de1716"
+    },
+    {
+      "path": "docs/assets/brand/ecosystem-dark.svg",
+      "sha256": "4d04b1b1d301de69ec3776c58d255404c20665a1bdc98b3a51b6ccb27efb5c4e"
+    },
+    {
+      "path": "docs/assets/brand/exoboot-card-dark.svg",
+      "sha256": "1c4772e4639cf79d1a94cb7c078eb8b8b2b749774735fddfca73923742a2be9e"
+    },
+    {
+      "path": "docs/assets/brand/skrillex-card-dark.svg",
+      "sha256": "3a541501e47e7758d27efa09fd93c8c898a6e681e9ca3771bc8516faac00f00b"
+    },
+    {
+      "path": "docs/assets/brand/exoui-card-dark.svg",
+      "sha256": "29f21af05d0e769c77c49d8762fad0100db29c3cd9897b6495ba876cbbc7f00e"
+    },
+    {
+      "path": "docs/assets/brand/emergmesh-card-dark.svg",
+      "sha256": "13fd696be45627f9a5e915f9b6b55155421b990746d83230e74b48dfbdf02c10"
+    },
+    {
+      "path": "docs/assets/brand/mikoshi-card-dark.svg",
+      "sha256": "4a633a33b007b30ddbfe0c89296c7e25bce0c92a0713cbfb8e6f57aa87572e4b"
+    },
+    {
+      "path": "docs/assets/brand/noosphere-card-dark.svg",
+      "sha256": "3e6ffa5eb3f3b8513e627402c75d15157d5e4c42241d803b0c2939ff21f41832"
+    },
+    {
+      "path": "docs/assets/brand/frontear-card-dark.svg",
+      "sha256": "f19861355d05bb27919616e0b94a46136d49eca2801a170b5632619feae611df"
+    },
+    {
+      "path": "docs/assets/brand/exodus-card-dark.svg",
+      "sha256": "65c057ee6b269eb4e2dc348038f5be088c319a814e1a626f4374fa29a66a1229"
+    },
+    {
+      "path": "docs/assets/brand/motes-card-dark.svg",
+      "sha256": "ca7e4552c6c4a95fa833bcf9b528234864829322759cc71362d7a53da341a0e3"
+    },
+    {
+      "path": "docs/assets/brand/mirbi-banner-light.svg",
+      "sha256": "404770604ddb7b450c5f6d33ab831b29d15f8d328d13a9c05bbb42bd72b5cbde"
+    },
+    {
+      "path": "docs/assets/brand/mirbi-logo-light.svg",
+      "sha256": "97fa88b8441e1127305571e95ad34f2e38cfad078019e7060446e05fbee3e2f6"
+    },
+    {
+      "path": "docs/assets/brand/ecosystem-light.svg",
+      "sha256": "6f91ae096d1031f7297222d3b180e5edd9e08f1455295f69174c5e3036171165"
+    },
+    {
+      "path": "docs/assets/brand/exoboot-card-light.svg",
+      "sha256": "aac76ff5ddd9022b6bb601b31ed6bb3cfe5deea9ea7ac384e06ba29dd9ccdb01"
+    },
+    {
+      "path": "docs/assets/brand/skrillex-card-light.svg",
+      "sha256": "62aa6ed0f25d30223eef5a37285446892249d9ed7c699ca7a8f4d5be6a05ac12"
+    },
+    {
+      "path": "docs/assets/brand/exoui-card-light.svg",
+      "sha256": "f60f608afa118667dd1954318bcd8f28a8701c68e44199ff201085c6d1dfc6f6"
+    },
+    {
+      "path": "docs/assets/brand/emergmesh-card-light.svg",
+      "sha256": "225b05b6e860f8067b55072a340a6b1307bf1fd3f3917cc4b458e451a3ce8b29"
+    },
+    {
+      "path": "docs/assets/brand/mikoshi-card-light.svg",
+      "sha256": "c7f4cc55cd10e13900ca69098b4d9ee928eea6d534fb3c522a0ba9b57e9be38f"
+    },
+    {
+      "path": "docs/assets/brand/noosphere-card-light.svg",
+      "sha256": "358b7714621fc3b9cd21acac82bda6b8c2078cce1e1b83aa9d8be35f59c6f9d0"
+    },
+    {
+      "path": "docs/assets/brand/frontear-card-light.svg",
+      "sha256": "640e21f7c0670d581f456ce6d76422268c526f13d2c049a10d522d3be49c5db8"
+    },
+    {
+      "path": "docs/assets/brand/exodus-card-light.svg",
+      "sha256": "f451c8d9629e7e69ea3307982083267638a72568e8b0a1819d332b108c228801"
+    },
+    {
+      "path": "docs/assets/brand/motes-card-light.svg",
+      "sha256": "9f2bd1f25d56155b38260e9b5b440a6cd6eb6c41d1784cb81f227578c2ae7395"
+    },
+    {
+      "path": "docs/assets/brand/mirbi-social.svg",
+      "sha256": "edad29ca86eaf44d3fc104076f4add23dd2ee6560fc03879b700fba197cee46b"
+    }
+  ]
+}

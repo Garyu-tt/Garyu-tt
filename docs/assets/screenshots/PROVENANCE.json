@@ -1,0 +1,16 @@
+[
+  {
+    "file": "docs/assets/screenshots/companion-050-dark.png",
+    "sha256": "e361fb4538a592698b98f81e1f9c3e3f1c56e1fed5293c4d4332988d8bc31847",
+    "original": "After-050-dark-home.png",
+    "source_commit": "4be6f012ab45310113a9019e81b32fd0b968196f",
+    "capture": "Windows HWND hardware Present, 0.5.0 R4, synthetic demonstration data; final R5 executable bytes identical"
+  },
+  {
+    "file": "docs/assets/screenshots/companion-050-light.png",
+    "sha256": "7f1540fb47e5959a78de62c330cb7c1e164470a31181107509bb206234006c23",
+    "original": "After-050-light-home.png",
+    "source_commit": "4be6f012ab45310113a9019e81b32fd0b968196f",
+    "capture": "Windows HWND hardware Present, 0.5.0 R4, synthetic demonstration data; final R5 executable bytes identical"
+  }
+]

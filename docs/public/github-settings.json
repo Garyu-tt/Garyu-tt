@@ -1,0 +1,17 @@
+{
+  "repository": "Garyu-tt/Garyu-tt",
+  "description": "Mirbi — independent developer, systems architect and researcher. Boot environments, binary translation, native interfaces, distributed infrastructure and persistent AI memory.",
+  "homepage": "https://github.com/Garyu-tt",
+  "topics": [
+    "systems-programming",
+    "binary-translation",
+    "native-ui",
+    "distributed-systems",
+    "ai-agents",
+    "research"
+  ],
+  "social_preview": "docs/assets/brand/mirbi-social.svg",
+  "upload_png_sha256": "609c1f3bdaa4eaee222a5e5165f9123dd947d2906beba3819f1d7bbbe2ad0cdc",
+  "application_status": "prepared; final application recorded in the presentation PR",
+  "visibility": "public"
+}
